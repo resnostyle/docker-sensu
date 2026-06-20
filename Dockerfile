@@ -1,4 +1,4 @@
-FROM centos:6
+FROM centos:8
 MAINTAINER Johnny Horvi <johnny.horvi@gmail.com>
 
 RUN rpm -Uvh http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm
